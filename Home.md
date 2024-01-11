@@ -1,5 +1,7 @@
 # Analyseren
+We zijn met ons groepje (Ilona, Viktor, Yu Jing, Rutger) woensdag (09/01/23) naar het Funda kantoor geweest, aan de Piet Heinkade. Hier hebben wij samen met onze opdrachtgevers, Lars en Marijn, onze opdracht besproken en de nodige vragen gesteld. Hieronder onze debriefing.
 
+## Debriefing
 **Contactgegevens**
 
 >   Bedrijfsnaam: Funda
