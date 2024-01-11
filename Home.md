@@ -55,11 +55,11 @@ _Mijlpalen en gebeurtenissen_
 
 > Contact prominent, een sectie met bijvoorbeeld naam/logo/nummer van de makelaar moet belangrijk in beeld zijn.
 
-_Relatie met andere projecten_
+**Relatie met andere projecten**
 
 > Deze opdracht is onderdeel van de complete Funda website.
 
-_Gebruikers van het eindresultaat_
+**Gebruikers van het eindresultaat**
 
 > De website is bedoeld voor een brede doelgroep van verschillende soorten mensen. Denk hier bijvoorbeeld aan verkopers, kopers en huurders, maar ook nieuwsgierige mensen die de website gebruiken voor entertainment en vrije tijd.
 
