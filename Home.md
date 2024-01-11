@@ -57,11 +57,11 @@ _Mijlpalen en gebeurtenissen_
 
 _Relatie met andere projecten_
 
-Deze opdracht is onderdeel van de complete Funda website.
+> Deze opdracht is onderdeel van de complete Funda website.
 
 _Gebruikers van het eindresultaat_
 
-De website is bedoeld voor een brede doelgroep van verschillende soorten mensen. Denk hier bijvoorbeeld aan verkopers, kopers en huurders, maar ook nieuwsgierige mensen die de website gebruiken voor entertainment en vrije tijd.
+> De website is bedoeld voor een brede doelgroep van verschillende soorten mensen. Denk hier bijvoorbeeld aan verkopers, kopers en huurders, maar ook nieuwsgierige mensen die de website gebruiken voor entertainment en vrije tijd.
 
 # Ontwerpen
 
