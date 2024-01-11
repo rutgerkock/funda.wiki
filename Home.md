@@ -41,6 +41,11 @@ _Mijlpalen en gebeurtenissen_
 
 > Voor 25 december moeten wij, als frontenders, een detailpagina aanpassen naar eigen behoren en inbreng. Zo moet de toegankelijkheid van de pagina verbeterd worden en mogen wij met nieuwe ideeën komen, zodat er een nieuwe blik en kennis op het ontwerp geworpen wordt.
 
+**Optioneel**
+> Google maps kaart
+
+> Complexe carrousel
+
 **Randvoorwaarden**
 
 > Implementeer het design volgens het aangeleverde Figma bestand.
