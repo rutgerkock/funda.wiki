@@ -68,6 +68,10 @@ _Optioneel_
 
 > De website is bedoeld voor een brede doelgroep van verschillende soorten mensen. Denk hier bijvoorbeeld aan verkopers, kopers en huurders, maar ook nieuwsgierige mensen die de website gebruiken voor entertainment en vrije tijd.
 
+## Wireflow/Breakdown
+![image](https://github.com/rutgerkock/funda/assets/114153177/cdaa4ee0-3b77-4ab5-b704-400b22265132)
+
+
 # Ontwerpen
 
 # Bouwen
