@@ -122,6 +122,28 @@ Toen het tijd werd om te coderen ben ik mobile-first begonnen, specifiek met de 
         </nav>
 ```
 
+Later ben ik verder gegaan met een andere sectie, waar ik een lijst heb van de kenmerken van een huis. Deze heb ik ook gemaakt met mobile first in gedachte. Deze is inmiddels responsive.
+
+```css
+#section_kenmerken div {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem 0;
+}
+
+#section_kenmerken div h3 {
+    width: 18rem;
+}
+
+@media (min-width: 700px) {
+
+    #section_kenmerken div {
+        display: flex;
+        flex-direction: row;
+    }
+}
+```
 # Testen
 
 # Integreren
