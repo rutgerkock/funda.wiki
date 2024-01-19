@@ -156,4 +156,7 @@ Als interactie heb ik een dropdown-menu gemaakt, waar nog een dropdown menu in z
 
 Als user-test ga ik kijken of de gebruiker zelfstandig het dropdown-menu gebruikt om de pagina te navigeren. De user-story is: _Je zit op de detailpagina van een huis bij Funda en wilt op zoek naar informatie over het kopen van een huis._
 
+Resultaten: 
+Menu is duidelijk te vinden, misschien is een openingsanimatie leuk, maar het is duidelijk onderverdeeld en goed te vinden.
+
 # Integreren
