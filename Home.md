@@ -148,7 +148,7 @@ Later ben ik verder gegaan met een andere sectie, waar ik een lijst heb van de k
 }
 ```
 # Testen
-##User test van interactie
+## User test van interactie
 Als interactie heb ik een dropdown-menu gemaakt, waar nog een dropdown menu in zit, om georganiseerd de website te kunnen navigeren.
 
 <img width="300" src="https://github.com/rutgerkock/funda/assets/114153177/8dc724c6-d727-4bc1-b46a-d5ef769cdb10">
