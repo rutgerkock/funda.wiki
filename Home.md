@@ -73,6 +73,8 @@ _Optioneel_
 
 
 # Ontwerpen
+<img width="600" alt="Screenshot 2024-01-19 at 10 03 25" src="https://github.com/rutgerkock/funda/assets/114153177/537b8c8c-6bff-4981-9411-51140f12292c">
+
 
 # Bouwen
 Toen het tijd werd om te coderen ben ik mobile-first begonnen, specifiek met de nav-bar. Vervolgens ben ik bezig geweest met de interactie die onderdeel is van de nav-bar. Ik heb een dropdown gemaakt met het HTML ```<details>``` element, zonder JavaScript te gebruiken. 
