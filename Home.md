@@ -75,7 +75,7 @@ _Optioneel_
 # Ontwerpen
 
 # Bouwen
-Toen het tijd werd om te coderen ben ik mobile-first begonnen, specifiek met de nav-bar. Vervolgens ben ik bezig geweest met de interactie die onderdeel is van de nav-bar. Ik heb een dropdown gemaakt met het HTML <details> element, zonder JavaScript te gebruiken. 
+Toen het tijd werd om te coderen ben ik mobile-first begonnen, specifiek met de nav-bar. Vervolgens ben ik bezig geweest met de interactie die onderdeel is van de nav-bar. Ik heb een dropdown gemaakt met het HTML ```<details>``` element, zonder JavaScript te gebruiken. 
 
 ```html
 <nav>
