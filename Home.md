@@ -75,6 +75,52 @@ _Optioneel_
 # Ontwerpen
 
 # Bouwen
+Toen het tijd werd om te coderen ben ik mobile-first begonnen, specifiek met de nav-bar. Vervolgens ben ik bezig geweest met de interactie die onderdeel is van de nav-bar. Ik heb een dropdown gemaakt met het HTML <details> element, zonder JavaScript te gebruiken. 
+
+```html
+<nav>
+            <a href="#">
+                <img src="assets/Logo.svg" alt="logo">
+            </a>
+            <div>
+                <details class="detailMenu">
+                    <summary id="menu"></summary>
+                    <ul class="subMenu">
+                        <details>
+                            <summary>Kopen</summary>
+                            <ul>
+                                <li><a href="#">Zoek een koopwoning</a></li>
+                                <li><a href="#">Zoek een NVM-aankoopmakelaar</a></li>
+                                <li><a href="#">Bereken je maandlasten</a></li>
+                                <li><a href="#">Alles dat je moet weten over kopen</a></li>
+                            </ul>
+                        </details>
+                        <details>
+                            <summary>Huren</summary>
+                            <ul>
+                                <li><a href="#">Zoek een koopwoning</a></li>
+                                <li><a href="#">Zoek een NVM-aankoopmakelaar</a></li>
+                                <li><a href="#">Bereken je maandlasten</a></li>
+                                <li><a href="#">Alles dat je moet weten over kopen</a></li>
+                            </ul>
+                        </details>
+                        <details>
+                            <summary>Verkopen</summary>
+                            <ul>
+                                <li><a href="#">Zoek een koopwoning</a></li>
+                                <li><a href="#">Zoek een NVM-aankoopmakelaar</a></li>
+                                <li><a href="#">Bereken je maandlasten</a></li>
+                                <li><a href="#">Alles dat je moet weten over kopen</a></li>
+                            </ul>
+                        </details>
+                    </ul>
+                </details>
+                <a href="#">
+                    <img src="assets/Icon2.svg" alt="iconAccount">
+                </a>
+            </div>
+        </nav>
+```
 
 # Testen
 
