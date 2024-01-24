@@ -271,3 +271,40 @@ Ik heb toegevoegd dat als een ander detail in het menu geopend wordt, de andere 
 
 # Integreren
 De pagina staat live op GitHub pages.
+
+# Feedback
+Een van de issues die ik heb ontvangen ging over hoe ik soms ID's gebruik in plaats van classes voor styling, dus feedback rondom specificity. Ik heb dit veranderd en gebruik meer classes of algemene element selectors om styling te geven, zie bijv. de code hieronder.
+```css 
+nav {
+    background-color: var(--main-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 3rem;
+    padding: 0.5rem 1rem;
+    z-index: 999;
+    position: fixed;
+}
+```
+```css
+a {
+    font-family: var(--main-font);
+    font-size: var(--second-font-size);
+    font-weight: var(--third-font-weight);
+    color: var(--third-font-color);
+    cursor: pointer;
+    text-decoration: none;
+}
+```
+```css
+    main section:nth-of-type(1) div {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        height: 100%;
+        gap: 0.25rem;
+        overflow: hidden;
+        padding: 3rem 0 0 0.25rem;
+    }
+```
+[Issue van Jelte](https://github.com/rutgerkock/funda/issues/5)
