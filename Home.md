@@ -151,7 +151,8 @@ Later ben ik verder gegaan met een andere sectie, waar ik een lijst heb van de k
 ## Kenmerken lijst
 Om de kenmerken van een huis op de detailpagina weer te geven heb ik een detail-list gebruikt, zie hieronder hoe dat eruit ziet.
 
-![image](https://github.com/rutgerkock/funda/assets/114153177/a228f6f0-54af-412a-9df7-d417eadd2a89)
+<img width="600" alt="Screenshot 2024-01-19 at 10 03 25" src="https://github.com/rutgerkock/funda/assets/114153177/a228f6f0-54af-412a-9df7-d417eadd2a89">
+
 ```html
             <h2>Oppervlakten en inhoud</h2>
             <h2 id="gebruikers_opp_h2">Gebruiksoppervlakten</h2>   
