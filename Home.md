@@ -71,6 +71,30 @@ _Optioneel_
 ## Wireflow/Breakdown
 ![image](https://github.com/rutgerkock/funda/assets/114153177/cdaa4ee0-3b77-4ab5-b704-400b22265132)
 
+## Stand-up
+**Hoe ver ben je met het mobile first bouwen/ontwerpen en je interactie?**
+
+Larissa: Mobile first gaat goed, de mobiele weergave is af. Mijn interactie werkt met alleen CSS, waar alleen nog wat interactie aan toegevoegd moet worden. Alleen nog wat kleine dingen toevoegen
+
+Remy: Klaar met het mobile-first design, interactie werkt goed. Design is al schaalbaar in de browser
+
+Jaymar: Nog een bug fixen, content uit JS moet nog deels opgemaakt worden. Het mobile-first design is af, dat met JS geldt voor de grotere pagina's.
+
+**Wat is je aanpak/planning voor aankomende week**
+
+Larissa: Laatste dingen rondom de sidebar afmaken, wiki schrijven en aan de readme werken. De presentatie ga ik als voorbeeld gebruiken, ik ben er al uit hoe ik dit ga doen, zodat ik het vandaag kan opleveren. 
+
+Remy: Design afschetsen, laatste dingen coderen. Planning is duidelijk, komt eruit.
+
+Jaymar: met Sanne bug fixen en zelf kijken naar het probleem met de content. Wiki en checkpoints schrijven.
+
+**Heb je ergens hulp bij nodig?
+
+Larissa: User test moet gedaan worden, dat zal ik met iemand samen moeten doen. Rest kom ik uit.
+
+Remy: Ik kom eruit.
+
+Jaymar: Hulp van Sanne met de bug, verder kom ik er zelf uit.
 
 # Ontwerpen
 We hebben een Figma bestand ontvangen met de volledige designs, kleuren en lettertypes. Hier heb ik ook icoontjes uit gebruikt.
