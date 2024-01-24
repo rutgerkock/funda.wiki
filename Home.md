@@ -327,7 +327,7 @@ Mijn huidige manier van documenteren bestaat uit een enkele pagina met een heel 
 
 Mijn huidige manier van documentatie in de wiki:
 
-<img width="280" alt="Screenshot 2024-01-24 at 10 50 36" src="hhttps://github.com/rutgerkock/funda/assets/114153177/45a35a5b-8af5-466b-a36b-a812d3988852">
+<img width="280" alt="Screenshot 2024-01-24 at 10 50 36" src="https://github.com/rutgerkock/funda/assets/114153177/45a35a5b-8af5-466b-a36b-a812d3988852">
 
 De ideale manier van documentatie in de wiki, mits de pagina's op chronologische volgorde staan:
 
