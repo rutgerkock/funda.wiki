@@ -265,4 +265,8 @@ Als user-test ga ik kijken of de gebruiker zelfstandig het dropdown-menu gebruik
 Resultaten: 
 Menu is duidelijk te vinden, misschien is een openingsanimatie leuk, maar het is duidelijk onderverdeeld en goed te vinden.
 
+Verbetering:
+Ik heb toegevoegd dat als een ander detail in het menu geopend wordt, de andere sluit, zodat er ten alle tijden maar 1 open kan zijn, om het overzicht gebruiksvriendelijk en overzichtelijk te houden.
+
 # Integreren
+De pagina staat live op GitHub pages.
