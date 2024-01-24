@@ -73,7 +73,7 @@ _Optioneel_
 
 
 # Ontwerpen
-We hebben een Figma bestand ontvangen met de volledige designs, kleuren en lettertypes.
+We hebben een Figma bestand ontvangen met de volledige designs, kleuren en lettertypes. Hier heb ik ook icoontjes uit gebruikt.
 <img width="600" alt="Screenshot 2024-01-19 at 10 03 25" src="https://github.com/rutgerkock/funda/assets/114153177/537b8c8c-6bff-4981-9411-51140f12292c">
 
 
