@@ -313,10 +313,11 @@ a {
 Een andere issue die ik heb gekregen van Kaan gaat over de semantiek in mijn HTML, waar ik bepaalde elementen op de verkeerde manier in een lijst zet en hoe ik dit makkelijk verhelpen kan.
 [Issue Kaan](https://github.com/rutgerkock/funda/issues/6)
 ```html
-                            <ul>
-                                <li><a href="#">Zoek een koopwoning</a></li>
-                                <li><a href="#">Zoek een NVM-aankoopmakelaar</a></li>
-                                <li><a href="#">Bereken je maandlasten</a></li>
-                                <li><a href="#">Alles dat je moet weten over kopen</a></li>
-                            </ul>
+ul>
+    <li><a href="#">Zoek een koopwoning</a></li>
+    <li><a href="#">Zoek een NVM-aankoopmakelaar</a></li>
+    <li><a href="#">Bereken je maandlasten</a></li>
+    <li><a href="#">Alles dat je moet weten over kopen</a></li>
+</ul>
+
 ```
