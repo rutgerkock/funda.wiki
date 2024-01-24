@@ -321,3 +321,16 @@ ul>
 </ul>
 
 ```
+
+# Documentatie
+Mijn huidige manier van documenteren bestaat uit een enkele pagina met een heel aantal tussenkopjes. Dit voldoet aan de richtlijnen van 1.3.3 en is op volgorde van de DLC. Het nadeel is dat dit minder overzichtelijk is. We zijn tot de conclusie gekomen dat de ideale manier is om het op volgorde van de DLC onder te verdelen in pagina's, met eigen kopjes. Dit is het meest overzichtelijk, chronologische volgorde binnen de pagina's is dan wel handig, rondom de iteraties. Feedback kan onderaan als los kopje worden genoteerd of als sectie onder testen.
+
+Mijn huidige manier van documentatie in de wiki:
+
+![image](https://github.com/rutgerkock/funda/assets/114153177/45a35a5b-8af5-466b-a36b-a812d3988852)
+
+
+De ideale manier van documentatie in de wiki, mits de pagina's op chronologische volgorde staan:
+
+<img width="280" alt="Screenshot 2024-01-24 at 10 50 36" src="https://github.com/rutgerkock/funda/assets/114153177/15b93a31-1fce-45b0-8e63-8d93430364f6">
+
