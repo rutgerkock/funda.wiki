@@ -147,6 +147,35 @@ Later ben ik verder gegaan met een andere sectie, waar ik een lijst heb van de k
     }
 }
 ```
+
+## Kenmerken lijst
+Om de kenmerken van een huis op de detailpagina weer te geven heb ik een detail-list gebruikt, zie hieronder hoe dat eruit ziet.
+
+![image](https://github.com/rutgerkock/funda/assets/114153177/a228f6f0-54af-412a-9df7-d417eadd2a89)
+```html
+            <h2>Oppervlakten en inhoud</h2>
+            <h2 id="gebruikers_opp_h2">Gebruiksoppervlakten</h2>   
+            <dl id="opp_kenmerken">                
+                <dt><h3>Wonen</h3></dt>
+                <dd><p>571 m²</p></dd>
+
+                <dt><h3>Overige inpandige ruimte</h3></dt>
+                <dd><p>311 m²</p></dd>
+
+                <dt><h3>Gebouwgebonden buitenruimte</h3></dt>
+                <dd><p>311 m²</p></dd>   
+                
+                <dt><h3>Externe bergruimte</h3></dt>
+                <dd><p>16 m²</p></dd>
+    
+                <dt><h3>Perceel</h3></dt>
+                <dd><p>620 m²</p></dd>
+    
+                <dt><h3>Inhoud</h3></dt>
+                <dd><p>1.750 m³</p></dd>
+            </dl>
+```
+
 # Testen
 ## User test van interactie
 Als interactie heb ik een dropdown-menu gemaakt, waar nog een dropdown menu in zit, om georganiseerd de website te kunnen navigeren.
