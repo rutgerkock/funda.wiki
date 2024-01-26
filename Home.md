@@ -346,6 +346,18 @@ ul>
 
 ```
 
+# Sprint review
+Bij de sprint-review op het Funda kantoor hebben we een code-review gedaan, dit waren de grooste pun ten die ik daar uit het gekregen.
+> Gebruik een enkele nav/footer met css in plaats van een mobiele en een desktop versie.
+> > https://github.com/fdnd-agency/funda/pull/20#discussion_r1466177655
+> Koppel je labels aan je inputs als je een form gebruikt, rondom toegankelijlkheid
+> > https://github.com/fdnd-agency/funda/pull/20#discussion_r1466163122
+> let op de uitlijning van de elementen. Met flex kan je heel makkelijk elementen centreren.
+je hebt grid toegepast, maar er zijn nog verbeteringen in te maken. Zo kan je bij de afbeeldingen de hoofd-afbeelding kunnen spreiden over 4 kolommen
+> > https://github.com/fdnd-agency/funda/pull/20#pullrequestreview-1843361170
+
+
+
 # Documentatie
 Mijn huidige manier van documenteren bestaat uit een enkele pagina met een heel aantal tussenkopjes. Dit voldoet aan de richtlijnen van 1.3.3 en is op volgorde van de DLC. Het nadeel is dat dit minder overzichtelijk is. We zijn tot de conclusie gekomen dat de ideale manier is om het op volgorde van de DLC onder te verdelen in pagina's, met eigen kopjes. Dit is het meest overzichtelijk, chronologische volgorde binnen de pagina's is dan wel handig, rondom de iteraties. Feedback kan onderaan als los kopje worden genoteerd of als sectie onder testen.
 
