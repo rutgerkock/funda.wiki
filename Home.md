@@ -349,12 +349,14 @@ ul>
 # Sprint review
 Bij de sprint-review op het Funda kantoor hebben we een code-review gedaan, dit waren de grooste pun ten die ik daar uit het gekregen.
 > Gebruik een enkele nav/footer met css in plaats van een mobiele en een desktop versie.
-> > https://github.com/fdnd-agency/funda/pull/20#discussion_r1466177655
+> **Zie:** https://github.com/fdnd-agency/funda/pull/20#discussion_r1466177655
+
 > Koppel je labels aan je inputs als je een form gebruikt, rondom toegankelijlkheid
-> > https://github.com/fdnd-agency/funda/pull/20#discussion_r1466163122
+> **Zie:** https://github.com/fdnd-agency/funda/pull/20#discussion_r1466163122
+
 > let op de uitlijning van de elementen. Met flex kan je heel makkelijk elementen centreren.
 je hebt grid toegepast, maar er zijn nog verbeteringen in te maken. Zo kan je bij de afbeeldingen de hoofd-afbeelding kunnen spreiden over 4 kolommen
-> > https://github.com/fdnd-agency/funda/pull/20#pullrequestreview-1843361170
+> **Zie:** https://github.com/fdnd-agency/funda/pull/20#pullrequestreview-1843361170
 
 
 
